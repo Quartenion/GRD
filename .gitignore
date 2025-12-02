@@ -1,0 +1,14 @@
+# Seguridad: No subir contraseñas
+/config/database.ini
+
+# Almacenamiento: No subir archivos pesados ni temporales
+/files/*
+!/files/index.html
+/logs/*
+!/logs/index.html
+/tmp/*
+/vendor/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
