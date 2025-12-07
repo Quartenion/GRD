@@ -24,10 +24,17 @@ return [
     'translator' => [
         'locale' => 'en_US',
     ],
+    // ... otras configuraciones que ya existan ...
+
     'service_manager' => [
         'aliases' => [
-            'Omeka\File\Store' => 'Omeka\File\Store\Local',
             'Omeka\File\Thumbnailer' => 'Omeka\File\Thumbnailer\ImageMagick',
+        ],
+    ],
+    'file_store' => [
+        'local' => [
+            'base_path' => null,
+            'base_uri' => null,
         ],
     ],
 ];
