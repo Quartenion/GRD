@@ -1,4 +1,15 @@
-# Omeka S
+# Omeka S - Proyecto P3
+
+## 📚 Documentación del Proyecto
+
+**¿Eres nuevo en el proyecto?** Consulta estas guías:
+
+- **[Tutorial de Configuración](TUTORIAL_CONFIGURACION.md)** - Guía completa paso a paso para configurar el proyecto
+- **[Guía Rápida](GUIA_RAPIDA.md)** - Comandos más utilizados y referencia rápida
+
+---
+
+## Acerca de Omeka S
 
 Omeka S is a web publication system for universities, galleries, libraries, archives, and museums. It consists of a local network of independently curated exhibits sharing a collaboratively built pool of items, media, and their metadata.
 
