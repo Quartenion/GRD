@@ -1,9 +1,9 @@
 <?php
 return [
-    'logger' => [
-        'log' => false,
-        'priority' => \Laminas\Log\Logger::NOTICE,
-    ],
+    'log' => [
+        'path' => OMEKA_PATH . '/logs/application.log',
+        'priority' => \Laminas\Log\Logger::INFO, // o \Laminas\Log\Logger::DEBUG para más detalle
+     ],
     'http_client' => [
         'sslcapath' => null,
         'sslcafile' => null,
