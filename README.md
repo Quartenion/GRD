@@ -12,6 +12,12 @@ La asignatura va de cómo se describen y se organizan los recursos digitales par
 
 **P3 · Repositorio de astronomía con Omeka S.** Es el proyecto grande de la asignatura: un repositorio digital sobre astronomía. Para llenarlo, en lugar de subir los recursos uno a uno, hay varios scripts en Python que recogen contenido de la NASA, de Internet Archive (vídeos y podcasts) y de colecciones de mapas celestes antiguos, y lo guardan en CSV. Después, esos CSV se importan de golpe con el módulo CSV Import. El repositorio tiene además mapas, visor de imágenes IIIF y navegación por facetas, todo con módulos de Omeka S.
 
+## Documentación
+
+- **[Seminario XML.docx](P%231/Seminario%20XML.docx)** · Mis apuntes del seminario de XML: qué es XML, cuándo usar elementos y cuándo atributos, cómo se valida con DTD, y la lluvia de ideas de metadatos que sirvió de base para el catálogo de videojuegos de la P1.
+- **[TUTORIAL_CONFIGURACION.md](P3/TUTORIAL_CONFIGURACION.md)** · La guía paso a paso para montar el Omeka S de la P3 desde cero: dependencias, base de datos, permisos y Apache.
+- **[GUIA_RAPIDA.md](P3/GUIA_RAPIDA.md)** · Los comandos más usados del proyecto, para tenerlos a mano.
+
 ## Cómo ejecutarlo
 
 ### P1 · XML
