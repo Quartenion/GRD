@@ -47,9 +47,14 @@ Los pasos detallados están en [`P3/TUTORIAL_CONFIGURACION.md`](P3/TUTORIAL_CONF
    dbname   = "omeka"
    host     = "localhost"
    ```
-   Si quieres partir de los datos del proyecto, importa uno de los volcados que hay en la carpeta:
+   Si quieres partir de los datos del proyecto, importa el volcado que hay en la carpeta:
    ```bash
    mysql -u <usuario> -p <base_de_datos> < datos_con_buscador.sql
+   ```
+   El volcado está limpio de datos personales, así que los usuarios tienen correos de ejemplo (`admin@example.com` y `editor@example.com`) y no tienen contraseña. Para poder entrar, genera una y guárdala en la base de datos:
+   ```bash
+   php -r "echo password_hash('tu_contraseña', PASSWORD_DEFAULT), PHP_EOL;"
+   mysql -u <usuario> -p <base_de_datos> -e "UPDATE user SET password_hash='<hash generado>' WHERE id=1;"
    ```
 4. Dale a Apache permisos de escritura en `files/`:
    ```bash
@@ -68,6 +73,6 @@ P#2/, P2/      <- paquetes de Omeka
 P3/            <- repositorio de astronomía con Omeka S
 ├── cosechador_*.py, mapas_celestes.py...   <- scripts que recogen el contenido
 ├── *.csv                                   <- datos listos para importar
-├── *.sql                                   <- volcados de la base de datos
+├── datos_con_buscador.sql                  <- volcado de la base de datos, sin datos personales
 └── modules/                                <- módulos de Omeka S
 ```
